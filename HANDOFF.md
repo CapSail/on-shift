@@ -2,6 +2,8 @@
 
 Claude: read `README.md`, `PROJECT_BRIEF.md` and `C:\Users\jrsjo\.claude\CLAUDE.md` first. This folder belongs to the chat **"1 ON SHIFT"** in the sidebar group **PHONE APPS**; the boss of that group is **"0 PHONE APPS PM"**, and the app list and rules are in `C:\Users\jrsjo\Desktop\Projects & Code\PHONE_APPS.md`.
 
+**2026-12-03:** the sidebar chat is now "1 🛡️ ON SHIFT", the only chat for ON SHIFT (SOC, AI school, Ghost CISO) and all its dev work. Drakehold has its own chat ("4 🐉 DRAKEHOLD (main)") and folder. Cap's rule: no side agents and no side chats; do the work in this chat.
+
 ## 2026-11-15: SHIFTY-1 merged into ON SHIFT
 
 Cap's call: both Shifty games run on the same engine, so one app, one engine, one install, here. Plan and reasons: `docs/MERGE_SHIFTY1.md`.
