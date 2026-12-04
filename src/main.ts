@@ -7,6 +7,7 @@ import { initPwa, requestPersist } from './engine/pwa';
 import { initShifty } from './engine/shifty-live';
 import { installGate, needsInstallGate } from './engine/install';
 import { getShift, setShift, type ShiftId } from './engine/shift';
+import './engine/plays'; // anonymous daily play count (see the file)
 
 interface Pack {
   /** make this shift the live one: its save drives sound and Shifty's hat, its runner is "start a round" */
