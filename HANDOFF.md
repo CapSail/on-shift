@@ -4,6 +4,8 @@ Claude: read `README.md`, `PROJECT_BRIEF.md` and `C:\Users\jrsjo\.claude\CLAUDE.
 
 **2026-12-03:** the sidebar chat is now "1 🛡️ ON SHIFT", the only chat for ON SHIFT (SOC, AI school, Ghost CISO) and all its dev work. Drakehold has its own chat ("4 🐉 DRAKEHOLD (main)") and folder. Cap's rule: no side agents and no side chats; do the work in this chat.
 
+**2026-12-10:** this chat's role is now in `CLAUDE.md` (loads automatically and wins over older notes here): ON SHIFT only, talk only to the PM, no side agents.
+
 ## 2026-11-15: SHIFTY-1 merged into ON SHIFT
 
 Cap's call: both Shifty games run on the same engine, so one app, one engine, one install, here. Plan and reasons: `docs/MERGE_SHIFTY1.md`.
